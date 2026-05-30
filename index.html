@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Titan Paddle</title>
+  <style>
+    :root {
+      --bg: #0f0c29;
+      --surface: #1a1a2e;
+      --accent: #00e5ff;
+      --accent2: #7c4dff;
+      --text: #e0e0e0;
+      --muted: #9e9e9e;
+      --border: rgba(0,229,255,0.15);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: linear-gradient(135deg, var(--bg) 0%, #302b63 50%, #24243e 100%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      min-height: 100vh;
+      padding: 0 0 60px;
+    }
+    header {
+      background: rgba(15,12,41,0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 24px 24px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .logo-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 4px;
+    }
+    .logo-icon {
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+    }
+    header h1 {
+      font-size: 1.6rem;
+      font-weight: 900;
+      letter-spacing: 4px;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    header p {
+      color: var(--muted);
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      margin-top: 2px;
+    }
+    main {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: rgba(26,26,46,0.7);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 20px;
+      backdrop-filter: blur(8px);
+    }
+    .card + .card { margin-top: 0; }
+    h2 {
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h2::before {
+      content: '';
+      display: block;
+      width: 3px;
+      height: 16px;
+      background: linear-gradient(180deg, var(--accent), var(--accent2));
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+    p { color: var(--text); margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      list-style: none;
+      margin: 8px 0 12px;
+      padding: 0;
+    }
+    ul li {
+      padding: 6px 0 6px 22px;
+      position: relative;
+      color: var(--text);
+    }
+    ul li::before {
+      content: '›';
+      color: var(--accent);
+      font-weight: 700;
+      position: absolute;
+      left: 4px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(0,229,255,0.1);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 10px;
+      font-size: 0.78rem;
+      color: var(--accent);
+      font-weight: 600;
+      letter-spacing: 1px;
+      margin: 2px 4px 2px 0;
+    }
+    .highlight {
+      background: rgba(0,229,255,0.07);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 12px 16px;
+      margin: 12px 0;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(0,229,255,0.3);
+      transition: border-color 0.2s;
+    }
+    a:hover { border-color: var(--accent); }
+    .updated {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-top: 8px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      letter-spacing: 1px;
+    }
+    footer span { color: var(--accent); font-weight: 700; }
+    @media (max-width: 500px) {
+      .card { padding: 22px 18px; }
+      header h1 { font-size: 1.3rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-row">
+    <div class="logo-icon">🎮</div>
+    <h1>TITAN PADDLE</h1>
+  </div>
+  <p>Privacy Policy · DerAk Soft</p>
+</header>
+
+<main>
+
+  <div class="card">
+    <h2>Overview</h2>
+    <p>
+      DerAk Soft ("we", "us", "our") built <strong>Titan Paddle</strong> as a
+      free-to-play game supported by advertising and optional in-app purchases.
+      This page explains what information is collected, why, and how it is used.
+    </p>
+    <div class="highlight">
+      By downloading or playing Titan Paddle you agree to the practices described
+      in this policy. If you do not agree, please uninstall the app.
+    </div>
+    <p class="updated">Last updated: May 2026</p>
+  </div>
+
+  <div class="card">
+    <h2>Information We Collect</h2>
+    <p>We do <strong>not</strong> create accounts, collect names, email addresses, or any personally identifiable information directly.</p>
+    <p>The following data is collected automatically through third-party SDKs embedded in the app:</p>
+    <ul>
+      <li><strong>Advertising ID</strong> — used by Google AdMob to show relevant ads and measure ad performance.</li>
+      <li><strong>Device &amp; usage data</strong> — device model, OS version, crash reports, and session statistics collected by Google's SDKs for analytics and stability.</li>
+      <li><strong>Purchase receipts</strong> — transaction records managed by Google Play Billing when you make an in-app purchase (Remove Ads, Pro Unlock).</li>
+    </ul>
+    <p><strong>Game progress</strong> (scores, unlocked levels, settings) is stored <em>only on your device</em> using Android's SharedPreferences and is never transmitted to any server.</p>
+  </div>
+
+  <div class="card">
+    <h2>How We Use Information</h2>
+    <ul>
+      <li>To display advertisements through Google AdMob and generate revenue that keeps the game free.</li>
+      <li>To process and verify in-app purchases through Google Play.</li>
+      <li>To diagnose crashes and improve app stability.</li>
+    </ul>
+    <p>We do not sell your information to third parties.</p>
+  </div>
+
+  <div class="card">
+    <h2>Third-Party Services</h2>
+    <p>Titan Paddle uses the following third-party services that have their own privacy policies:</p>
+    <p>
+      <span class="badge">Google AdMob</span>
+      <span class="badge">Google Play Billing</span>
+      <span class="badge">Google Analytics for Firebase</span>
+    </p>
+    <ul>
+      <li>
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
+          Google Privacy Policy
+        </a>
+      </li>
+      <li>
+        <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">
+          AdMob — How Google uses information from apps
+        </a>
+      </li>
+    </ul>
+    <p>
+      These services may collect data as described in their own policies. We encourage you to review them.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Advertising &amp; Your Choices</h2>
+    <p>
+      We use Google AdMob to show ads. AdMob may use your device's Advertising ID to
+      show personalised ads based on your interests.
+    </p>
+    <ul>
+      <li>You can opt out of personalised ads in your Android device settings under <strong>Privacy → Ads</strong>.</li>
+      <li>EU/EEA users are shown a consent form on first launch to choose whether personalised ads are shown.</li>
+      <li>Purchasing <strong>Remove Ads</strong> or <strong>Pro Unlock</strong> inside the app removes all banner and interstitial ads entirely.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Children's Privacy</h2>
+    <p>
+      Titan Paddle is not directed at children under the age of 13. We do not
+      knowingly collect personal information from children under 13. If you
+      believe a child has provided personal information to us, please contact us
+      so we can take appropriate action.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Data Retention &amp; Security</h2>
+    <p>
+      Game progress data is stored locally on your device and can be removed by
+      uninstalling the app. Data collected by third-party SDKs is retained
+      according to their respective policies.
+    </p>
+    <p>
+      We implement reasonable security measures but no method of electronic
+      storage or transmission is 100% secure.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Your Rights</h2>
+    <p>Depending on your location you may have rights to:</p>
+    <ul>
+      <li>Access the personal data held about you.</li>
+      <li>Request correction or deletion of your data.</li>
+      <li>Opt out of personalised advertising (see Advertising section above).</li>
+      <li>Lodge a complaint with your local data protection authority.</li>
+    </ul>
+    <p>To exercise these rights, contact us at the email below.</p>
+  </div>
+
+  <div class="card">
+    <h2>Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Changes are effective
+      when posted on this page. We recommend checking this page periodically.
+      Continued use of the app after changes constitutes acceptance.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Contact Us</h2>
+    <p>If you have questions about this Privacy Policy, please contact:</p>
+    <div class="highlight">
+      <strong>DerAk Soft</strong><br/>
+      Email: <a href="mailto:Deraksoft@gmail.com">Deraksoft@gmail.com</a>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 <span>DerAk Soft</span> · Titan Paddle · All rights reserved.</p>
+</footer>
+
+</body>
+</html>
